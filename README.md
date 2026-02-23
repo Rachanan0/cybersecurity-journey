@@ -1,4 +1,4 @@
- # 🚀 My Cybersecurity Journey
+ # 🚀 My CyberSecurity Journey
 
 Hi! I am a B.Tech Cybersecurity student passionate about SOC operations, threat detection, and blue-team security.
 This repository documents my hands-on learning, platforms I practiced on, tools I used, and skills I gained. 
@@ -63,5 +63,5 @@ Skills gained:
 ## 📫 Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/rachana-nunemunthala-a770ab27a/]
-- GitHub: []
+- GitHub: [https://github.com/Rachanan0]
 
